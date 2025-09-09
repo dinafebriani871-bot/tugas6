@@ -1,4 +1,4 @@
-<?php
+ <?php
 if ($_SERVER["REQUEST_METHOD"] == "GET" && isset($_GET['alas']) && isset($_GET['tinggi'])) {
     $alas = $_GET['alas'];
     $tinggi = $_GET['tinggi'];
